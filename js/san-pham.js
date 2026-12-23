@@ -34,7 +34,7 @@ kinds[n] = { on: on ? 'true' : 'false', bg: on ? '#B4481A' : 'transparent', ink:
 const pills = {};
 ['all'].concat(groups).forEach((n) => {
 const on = n === need;
-pills[n] = { on: on ? 'true' : 'false', bg: on ? '#B4481A' : '#FFFFFF', ink: on ? '#FFFFFF' : '#7A3310', line: on ? '#B4481A' : '#CFC2B8', pick: () => { this.setState(n === 'ga_chim' ? { need: n, loai: 'all', q: '' } : { need: n, q: '' }); const bar = document.getElementById('bo-loc'); if (bar && window.scrollY > 0) window.scrollTo(0, Math.max(0, bar.getBoundingClientRect().top + window.scrollY - 16)); } };
+pills[n] = { on: on ? 'true' : 'false', bg: on ? '#B4481A' : '#FFFFFF', ink: on ? '#FFFFFF' : '#7A3310', line: on ? '#B4481A' : '#CFC2B8', pick: () => { this.setState(n === 'ga_chim' ? { need: n, loai: 'all', q: '' } : { need: n, q: '' }); const bar = document.getElementById('vung-loc'); if (bar && window.scrollY > 0) window.scrollTo(0, Math.max(0, bar.getBoundingClientRect().top + window.scrollY - 16)); } };
 });
 const open = {}, key = {};
 const pick = (k, el) => {
