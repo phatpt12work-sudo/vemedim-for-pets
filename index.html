@@ -65,7 +65,7 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 .dau{padding:12px 16px!important}.dau-logo>img{height:34px!important}
 .dau .ve-nha{display:inline!important}.dau nav a[aria-current]{display:none!important}
 .dau nav a{font-weight:600!important}
-.mo-dau{padding:28px 20px 0!important;gap:16px!important}
+.mo-dau{padding:32px 20px 60px!important;gap:16px!important}
 .mo-dau h1{font-size:min(9.3vw,52px)!important;line-height:1.18!important;white-space:nowrap}
 .mo-dau svg[viewBox="0 0 180 180"]{display:none}
 .mo-dau>div:first-child{font-size:13px!important;padding:7px 14px!important;white-space:nowrap}
@@ -132,13 +132,33 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 #dong-chi-tiet{position:fixed;right:22px;top:calc(12vh + 22px);top:calc(12dvh + 22px);background:#FFFFFF!important;box-shadow:0 6px 16px rgba(90,40,14,.18)}
 }
 @media (hover: none){.lift:hover{transform:none!important}.dm-o:hover .dm-anh{transform:none!important}}
+/* nen anh sang chuyen dong */
+.goi>div,.goi2>div{position:relative}
+.nen{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit}
+.nen i{position:absolute;display:block;border-radius:50%}
+.nen .a1{left:-22%;bottom:-46%;width:74%;height:112%;background:radial-gradient(closest-side,rgba(255,122,52,.92),rgba(255,150,84,.62) 42%,rgba(255,180,120,0));animation:troi1 16s ease-in-out infinite alternate}
+.nen .a2{right:-24%;bottom:-40%;width:78%;height:116%;background:radial-gradient(closest-side,rgba(255,128,104,.86),rgba(255,160,132,.52) 45%,rgba(255,190,160,0));animation:troi2 19s ease-in-out infinite alternate}
+.nen .a3{left:18%;bottom:-62%;width:66%;height:108%;background:radial-gradient(closest-side,rgba(255,205,92,.95),rgba(255,214,130,.55) 48%,rgba(255,226,170,0));animation:troi3 14s ease-in-out infinite alternate}
+.nen .a4{right:2%;top:-44%;width:52%;height:84%;background:radial-gradient(closest-side,rgba(255,206,160,.75),rgba(255,224,196,0));animation:troi1 21s ease-in-out infinite alternate-reverse}
+.nen .a5{left:22%;top:8%;width:56%;height:74%;background:radial-gradient(closest-side,rgba(255,254,252,.96),rgba(255,254,252,.7) 50%,rgba(255,254,252,0))}
+.nen .chan-troi{left:50%;top:calc(100% - 5.5vw);width:460%;aspect-ratio:1/1;transform:translateX(-50%);background:linear-gradient(180deg,#FFFFFF 0,#F6F3F0 5.4vw);box-shadow:0 0 0 1.5px rgba(255,255,255,.95),0 -6px 26px rgba(255,255,255,.95),0 -26px 90px rgba(255,150,70,.6)}
+.nen .hat{inset:0;border-radius:0;opacity:.28;mix-blend-mode:soft-light;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .25 0 0 0 0 .08 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.nen b{position:absolute;width:var(--k,8px);height:var(--k,8px);border-radius:50%;background:radial-gradient(closest-side,#FFFFFF 22%,rgba(255,244,214,.75) 40%,rgba(255,220,160,0));animation:lap 5s ease-in-out infinite;animation-delay:var(--t,0s)}
+@keyframes troi1{to{transform:translate(9%,-9%) scale(1.12)}}
+@keyframes troi2{to{transform:translate(-11%,-7%) scale(1.08)}}
+@keyframes troi3{to{transform:translate(12%,-12%) scale(1.15)}}
+@keyframes lap{0%,100%{opacity:.15;transform:translateY(0) scale(.7)}50%{opacity:1;transform:translateY(-14px) scale(1.15)}}
+@media (max-width: 720px){.nen .a1{width:120%;left:-60%}.nen .a2{width:124%;right:-64%}.nen .a3{width:110%;left:-5%}.nen .a5{left:-10%;width:120%}.nen .chan-troi{width:340%;top:calc(100% - 7.4vw);background:linear-gradient(180deg,#FFFFFF 0,#F6F3F0 7.2vw)}.mo-dau-sp{padding-bottom:52px!important}}
+@media (min-width: 1500px){.mo-dau{padding-bottom:9vw!important}.mo-dau-sp{padding-bottom:8.4vw!important}}
+@media (prefers-reduced-motion: reduce){.nen i,.nen b{animation:none}}
 @media (max-width: 720px){.sp img{filter:none!important}}
 </style>
 </head>
 <body>
 <div data-page="1" style="position: relative; background: #F6F3F0; color: #7A3310; font-family: 'Be Vietnam Pro', Montserrat, system-ui, sans-serif; font-size: 16px; line-height: 1.6; overflow: hidden">
 
-<section style="position: relative; overflow: hidden; background: radial-gradient(48% 40% at 50% 30%, rgba(255,253,250,0.92) 0%, rgba(255,253,250,0.7) 55%, rgba(255,253,250,0) 100%), repeating-linear-gradient(90deg, rgba(255,255,255,0.62) 0px, rgba(255,255,255,0.10) 30px, rgba(214,120,58,0.10) 56px), radial-gradient(52% 62% at 4% 104%, #F28A48 0%, #F9B07A 30%, rgba(255,208,168,0.75) 58%, rgba(255,236,218,0) 100%), radial-gradient(52% 62% at 96% 104%, #F28A48 0%, #F9B07A 30%, rgba(255,208,168,0.75) 58%, rgba(255,236,218,0) 100%), linear-gradient(180deg, #FFFDFB 0%, #FFF4EA 45%, #FFE3CB 100%); box-shadow: inset 0 -2px 0 #F6F3F0; color: #7A3310">
+<section style="position: relative; overflow: hidden; background: linear-gradient(180deg, #FFFCF8 0%, #FFF3E8 60%, #FFE6D2 100%); color: #7A3310">
+<span class="nen" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i><i class="a5"></i><i class="chan-troi"></i><i class="hat"></i><b style="left: 8%; top: 58%; --k: 28px; --t: -0s"></b><b style="left: 17%; top: 34%; --k: 18px; --t: -1.6s"></b><b style="left: 27%; top: 76%; --k: 24px; --t: -3.1s"></b><b style="left: 73%; top: 70%; --k: 20px; --t: -0.8s"></b><b style="left: 82%; top: 40%; --k: 28px; --t: -2.4s"></b><b style="left: 91%; top: 62%; --k: 18px; --t: -3.8s"></b><b style="left: 66%; top: 20%; --k: 16px; --t: -4.4s"></b><b style="left: 38%; top: 82%; --k: 16px; --t: -2s"></b></span>
 <header class="dau" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
 <a href="index.html" aria-label="Vemedim, về trang chủ" class="dau-logo" style="display: flex; align-items: center; gap: 12px; color: #7A3310; text-decoration: none"><img width="900" height="243" src="images/logo.webp" alt="Vemedim" style="display: block; height: 52px; width: auto"></a>
 <nav aria-label="Menu chính" style="display: flex; flex-wrap: wrap; gap: 4px 36px; font-size: 16px">
@@ -147,7 +167,7 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 </nav>
 <a href="#lien-he" style="background: linear-gradient(100deg, #C9551D, #A23F12); color: #FFFFFF; border-radius: 999px; padding: 12px 28px; font-size: 15px; font-weight: 700; text-decoration: none">Liên hệ</a>
 </header>
-<div class="mo-dau" style="position: relative; max-width: 1000px; margin: 0 auto; padding: 56px 24px 0; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
+<div class="mo-dau" style="position: relative; max-width: 1000px; margin: 0 auto; padding: 72px 24px 128px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
 <div style="align-self: center; background: rgba(255,255,255,0.85); color: #5E534D; border-radius: 999px; padding: 9px 22px; font-size: 15px; font-weight: 500">Dòng sản&nbsp;phẩm chăm sóc chó&nbsp;mèo của <span style="color: #B4481A; font-weight: 700">Vemedim</span></div>
 <div style="position: relative">
 <svg aria-hidden="true" viewBox="0 0 180 180" style="position: absolute; left: -178px; top: -40px; width: 190px; height: 190px" fill="none"><path d="M150 52A74 74 0 1 0 92 164" stroke="#F28E4F" stroke-width="2.5" stroke-dasharray="8 9" stroke-linecap="round"></path><g transform="translate(92 146) scale(0.14)" fill="#E5672A"><ellipse cx="100" cy="150" rx="52" ry="42"></ellipse><ellipse cx="26" cy="98" rx="20" ry="28"></ellipse><ellipse cx="72" cy="46" rx="21" ry="30"></ellipse><ellipse cx="128" cy="46" rx="21" ry="30"></ellipse><ellipse cx="174" cy="98" rx="20" ry="28"></ellipse></g></svg>
@@ -157,21 +177,7 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 <a href="san-pham.html" style="display: inline-flex; align-items: center; gap: 20px; background: linear-gradient(100deg, #C9551D, #A23F12); color: #FFFFFF; border-radius: 999px; padding: 7px 7px 7px 30px; font-size: 17px; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 5px rgba(255,255,255,0.8), 0 18px 36px rgba(214,100,40,0.28)"><span>Tìm sản&nbsp;phẩm cho boss</span> <span style="width: 46px; height: 46px; border-radius: 50%; background: #FFFFFF; color: #B4481A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h12M10 4l5 5-5 5"></path></svg></span></a>
 </div>
 
-<div class="cong-ty" style="position: relative; max-width: 1000px; margin: 0 auto; padding: 56px 24px 72px">
-<div style="box-sizing: border-box; padding: 20px; border-radius: 40px; background: linear-gradient(150deg, #FFFFFF 0%, #FFF6EE 100%); color: #7A3310; box-shadow: 0 0 0 6px rgba(255,255,255,0.5), 0 28px 60px rgba(160,72,24,0.18); display: flex; flex-wrap: wrap; align-items: stretch; gap: 20px">
-<div style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; padding: 28px 28px 24px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 18px">
-<div style="background: #FDEBDD; color: #8A3613; border-radius: 999px; padding: 8px 20px; font-size: 15px; font-weight: 600">Về công ty</div>
-<h2 style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.2; font-weight: 700; letter-spacing: -0.03em">Công ty Vemedim</h2>
-<p style="margin: 0; font-size: 17px; color: #5E534D">Vemedim sản xuất thuốc thú&nbsp;y và chế&nbsp;phẩm&nbsp;sinh&nbsp;học tại Cần&nbsp;Thơ từ&nbsp;năm&nbsp;1992, dùng cho thú&nbsp;cưng, gia&nbsp;súc, gia&nbsp;cầm và thủy&nbsp;sản.</p>
-<a href="https://vemedim.com/vi/3/chuyen-nganh-thu-cung/home" target="_blank" rel="noopener" style="margin-top: 6px; display: inline-flex; align-items: center; gap: 18px; background: #B4481A; color: #FFFFFF; border-radius: 999px; padding: 6px 6px 6px 26px; font-size: 16px; font-weight: 700; text-decoration: none">Xem trang Vemedim <span style="width: 44px; height: 44px; border-radius: 50%; background: #FFFFFF; color: #7A3310; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h12M10 4l5 5-5 5"></path></svg></span></a>
-</div>
-<div style="flex: 0 1 352px; min-width: 0; margin: 0 auto; overflow: hidden; border-radius: 28px; background: linear-gradient(150deg, #FFD9B5, #F6A263 50%, #E5672A)"><div role="img" aria-label="Bé chó và bé mèo quấn khăn caro xanh, đeo kính râm, cầm kem" class="hai-bo" style="position: relative; width: 100%; aspect-ratio: 352 / 336">
-<div style="position: absolute; left: 50%; top: 54%; width: 88%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); border-radius: 50%; background: rgba(255,247,239,0.34)"></div>
-<img loading="lazy" width="442" height="600" decoding="async" src="images/nho/be-cho.webp" alt="" style="position: absolute; left: 14px; bottom: 76px; height: 242px; width: 179px; filter: drop-shadow(0 10px 14px rgba(90,40,14,0.22)); object-fit: cover; object-position: 100% 50%">
-<img loading="lazy" width="407" height="600" decoding="async" src="images/nho/be-meo.webp" alt="" style="position: absolute; right: 6px; bottom: 9px; height: 254px; width: 172px; filter: drop-shadow(0 10px 14px rgba(90,40,14,0.22)); object-fit: cover; object-position: 0% 50%">
-</div></div>
-</div>
-</div>
+
 </section>
 
 <section class="goc dau-goc" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 120px; display: flex; flex-direction: column; gap: 20px; width: 1212px; height: 606px">
@@ -322,7 +328,8 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 
 
 <section id="loi-nhan" style="max-width: 1248px; box-sizing: border-box; margin: 0 auto; padding: 0 24px 96px; width: 1248px; height: 484px">
-<div class="goi" style="position: relative; overflow: hidden; background: repeating-linear-gradient(90deg, rgba(255,255,255,0.62) 0px, rgba(255,255,255,0.10) 30px, rgba(214,120,58,0.10) 56px), radial-gradient(70% 90% at 50% 130%, #F28A48 0%, #F9B07A 40%, rgba(255,208,168,0.7) 68%, rgba(255,236,218,0) 100%), linear-gradient(180deg, #FFFDFB 0%, #FFF4EA 45%, #FFE3CB 100%); color: #7A3310; border-radius: 40px; padding: 22px clamp(20px, 3vw, 40px) 0; text-align: center">
+<div class="goi" style="position: relative; overflow: hidden; background: linear-gradient(180deg, #FFFCF8 0%, #FFF3E8 60%, #FFE6D2 100%); color: #7A3310; border-radius: 40px; padding: 22px clamp(20px, 3vw, 40px) 0; text-align: center">
+<span class="nen" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i><i class="a5"></i><i class="hat"></i><b style="left: 8%; top: 58%; --k: 28px; --t: -0s"></b><b style="left: 17%; top: 34%; --k: 18px; --t: -1.6s"></b><b style="left: 27%; top: 76%; --k: 24px; --t: -3.1s"></b><b style="left: 73%; top: 70%; --k: 20px; --t: -0.8s"></b><b style="left: 82%; top: 40%; --k: 28px; --t: -2.4s"></b><b style="left: 91%; top: 62%; --k: 18px; --t: -3.8s"></b><b style="left: 66%; top: 20%; --k: 16px; --t: -4.4s"></b><b style="left: 38%; top: 82%; --k: 16px; --t: -2s"></b></span>
 <svg class="dau-chan" aria-hidden="true" width="34" height="34" viewBox="0 0 40 40" fill="#E8793A" style="position: absolute; left: 24%; top: 34px; opacity: 0.22; transform: rotate(-24deg)"><ellipse cx="20" cy="27" rx="9" ry="7.5"></ellipse><ellipse cx="7" cy="18" rx="3.8" ry="5"></ellipse><ellipse cx="15.500" cy="10" rx="3.8" ry="5.2"></ellipse><ellipse cx="24.500" cy="10" rx="3.8" ry="5.2"></ellipse><ellipse cx="33" cy="18" rx="3.8" ry="5"></ellipse></svg>
 <svg class="dau-chan" aria-hidden="true" width="28" height="28" viewBox="0 0 40 40" fill="#E8793A" style="position: absolute; right: 25%; top: 58px; opacity: 0.22; transform: rotate(20deg)"><ellipse cx="20" cy="27" rx="9" ry="7.5"></ellipse><ellipse cx="7" cy="18" rx="3.8" ry="5"></ellipse><ellipse cx="15.500" cy="10" rx="3.8" ry="5.2"></ellipse><ellipse cx="24.500" cy="10" rx="3.8" ry="5.2"></ellipse><ellipse cx="33" cy="18" rx="3.8" ry="5"></ellipse></svg>
 <div>
